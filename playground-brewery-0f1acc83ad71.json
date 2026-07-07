@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "playground-brewery",
+  "private_key_id": "0f1acc83ad715fd5c012708dae1e4855ef02f3d9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCZX7WIxihTuKRH\nfTA1razsyL3R2Ks/DlQ3iDVT6X8e10+D1dMihm9eu999IlBHInc0OX0U/Cd+I5b4\nUqXCdoPO3HP2bf10PUtXb2Wd91Xr/EUMkbYu6dbxotrglGYsNh9+N2WreiOD+Syz\ngPzehGhjDcLsidFWORLhJ12a72wRIreRkpmsIXnhaEmX+ms1CAsO3X64XiBgy26I\nYfOFG8MMAyM+bddQXmcClPoye2R2CdYq3MIWA5VEFnDW6OFNQn4XjdsCpMpBORA+\nflKhUmRgx7/qGigXp5vWfMt7ExRhTRSLG5uVJe0khAuEhdUOpRHDj7SQX+hgaExA\nZR1WSACrAgMBAAECggEAEKfZIfJK/NSHWpAYxSuIJOqj2n8KEb3vnVw4VlV8DZBa\nPTniRNSOkZ4bZg5s41y1z0ES+U1syID66xqmj5ipNbSxDyjgplflr6gUQ/RRK2Bo\n6zWDsFKKmhESbeMPuWtjPiSr8NRBuRo9JX0zeMKuR1t+OIu65P8rsrHAs4uek7mj\nZFLbJJ5wlZ0ytoIXRYy/5qcir8x7Q4o3Pur7hGewedIxFMziULG1C9iFk/tjPt2t\nK7JAgRXeID4JXdUUdiAYGoTmfxqTkJ33gPfnZPLPgyOfbc9Ot76LseaYkNLUV3L7\neXwC4eAyWtbQqMAHHuqg5djC6efpmGU7xCkVfvX/AQKBgQDJ3XD8HNa6tBN9Ang8\nHz8hav6H1vuPGZVK8TA6Tu+2zSwqPoMVFSjw3Jk973pzi9A4xHjubXpyY8pF20c5\nwSb4C5SnLBVYpzqG+TDoXYnFVlB0GzybXZlirtnXPWU+gtd6+Uz/3HXTTAyXyqQG\nO0Gw1j87B5qBSw/GI80hZlxngQKBgQDCgTl7n2vwolmktCBRIDclKAYyFvl/Cl5c\nhtHPrdZoM/PlbqJ0VcEJB+RNtQfNnnl/Irb7krlvxsnvD6/Q8Q5Qdw5/DTuATnAN\nyYzaf0ViphF64KTp40SYLAzn0O1H66YXKSb5UesMP18L3BnaqXS5Eqnnwksxnt23\nO5r7ZWGeKwKBgCWgmUblOUFj/531r+PFD0dzYi5/7DQoWKO3gX3c6OHyLKFTNavg\nXdlHxWi+Et0m2pE6TjBjR8e6wiFzVjt1vYXO4s6mcPQtd8Ng/7TQerXF+Qkraoir\nUcQLQ5/TWePlD7Vkcu3ecjgInPBOXXSr5vrHdNHUAQDItRAB7GKlaeQBAoGBAKUo\nl4f6cext3xK1BO/+G/VIDCLCUW7nfgKxVD01zmbDHqnGDNod6wDhG6JEQvD9TQuA\njcIG78ETGmsNdexElDQNNFj8AndLo2iBqUHrah5/Bz7AvCgCHD/ev8KkLKeyWGE4\nR2jTf3Px56Ipbia3V27Dg1RRLgpfbMLnMQ2hI4frAoGARscPNftnlX/o02LhTOYa\nhChnqKj44u6kI249QZS48VeIhQXDNA+lqj55Jem9zqOCOnBR320ONV7xkoIH1ywW\n4vJFOASqhctaU9n7IJV2kJ5sRKiEMrYMsPY8bshp4jnZ78oHT30MN7SJ3ctWODOd\nPSVwoChBtYR5l38p4wkFzYs=\n-----END PRIVATE KEY-----\n",
+  "client_email": "brewery-sheet-bot@playground-brewery.iam.gserviceaccount.com",
+  "client_id": "115822070957825936895",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/brewery-sheet-bot%40playground-brewery.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
